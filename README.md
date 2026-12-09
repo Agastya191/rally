@@ -4,7 +4,7 @@ Events, RSVPs and reminders for any Discord server. Post an event with `/event c
 **Going / Maybe / Can't make it**, everyone sees the time in their own time zone, and everyone going is
 pinged before it starts.
 
-**[Add Rally to your server](INVITE_LINK_HERE)** · **[Support server](SUPPORT_SERVER_LINK_HERE)** ·
+**[Add Rally to your server](https://discord.com/oauth2/authorize?client_id=1579981479738474518)** · **[Support server](SUPPORT_SERVER_LINK_HERE)** ·
 [Privacy Policy](docs/privacy.md) · [Terms of Service](docs/terms.md)
 
 ## Features
