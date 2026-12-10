@@ -24,9 +24,15 @@ client.once(Events.ClientReady, (c) => {
   startScheduler(c);
 });
 
+client.on(Events.GuildCreate, () => {
+  console.log(`Joined a server (now in ${client.guilds.cache.size})`);
+});
+
 // Delete a server's events and settings when the bot is removed from it.
 client.on(Events.GuildDelete, (guild) => {
-  if (guild.available) deleteGuildData(guild.id);
+  if (!guild.available) return;
+  deleteGuildData(guild.id);
+  console.log(`Removed from a server (now in ${client.guilds.cache.size}); its data was deleted`);
 });
 
 async function replyError(interaction: Interaction, label: string, err: unknown) {
