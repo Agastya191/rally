@@ -23,7 +23,7 @@ terms.
 
 ## Privacy
 
-How Rally handles data is described in the [Privacy Policy](https://agastya191.github.io/rally-legal/privacy).
+How Rally handles data is described in the [Privacy Policy](https://rallyteam-hq.github.io/rally-legal/privacy).
 
 ## Availability
 
