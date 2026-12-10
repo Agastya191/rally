@@ -73,6 +73,16 @@ sudo systemctl enable --now rally
 sudo journalctl -u rally -f      # watch logs; look for "Ready as Rally#…"
 ```
 
+## Log retention
+
+The privacy policy says logs are kept for up to 30 days. Make the server enforce that:
+
+```bash
+sudo mkdir -p /etc/systemd/journald.conf.d
+printf '[Journal]\nMaxRetentionSec=30day\n' | sudo tee /etc/systemd/journald.conf.d/retention.conf
+sudo systemctl restart systemd-journald
+```
+
 ## Backups
 
 SQLite needs `.backup` (not a plain file copy) while the bot is running. Daily backup, keeping 14 days:

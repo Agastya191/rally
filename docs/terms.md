@@ -1,11 +1,8 @@
-> **DRAFT. Review before publishing.** Replace every `[BRACKETED]` placeholder. This is a plain starting
-> point, not legal advice. Have someone qualified review it before you charge money for anything.
-
 # Rally Terms of Service
 
-_Last updated: [DATE]_
+_Last updated: December 9, 2026_
 
-These terms cover your use of Rally ("the bot"), a Discord app run by [YOUR NAME OR TEAM NAME] ("we"). By
+These terms cover your use of Rally ("the bot"), a Discord app run by the Rally Team ("we"). By
 adding Rally to a server or using its commands, you agree to these terms. If you don't agree, don't use Rally.
 
 ## Using Rally
@@ -26,7 +23,7 @@ terms.
 
 ## Privacy
 
-How Rally handles data is described in the [Privacy Policy]([PRIVACY POLICY URL]).
+How Rally handles data is described in the [Privacy Policy](https://agastya191.github.io/rally-legal/privacy).
 
 ## Availability
 
@@ -46,13 +43,13 @@ using Rally if they break these terms, and we may change or stop Rally at any ti
 
 ## Changes to these terms
 
-We may update these terms. We will change the date above and post a notice in [SUPPORT SERVER]. Continuing to
+We may update these terms. We will change the date above and post a notice in the Rally Support server. Continuing to
 use Rally after a change means you accept the new terms.
 
 ## Governing law
 
-These terms are governed by the laws of [JURISDICTION].
+These terms are governed by the laws of the State of Georgia, United States.
 
 ## Contact
 
-[SUPPORT SERVER LINK] · [CONTACT EMAIL]
+[Rally Support server](https://discord.gg/57mvCd2AMS)

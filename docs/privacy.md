@@ -1,12 +1,8 @@
-> **DRAFT. Review before publishing.** Written from what Rally's code does as of version 0.1.0. Replace every
-> `[BRACKETED]` placeholder. If you change what Rally stores, update this page. This is not legal advice.
-
 # Rally Privacy Policy
 
-_Last updated: [DATE]_
+_Last updated: December 9, 2026_
 
-Rally ("the bot") is a Discord app for scheduling events and collecting RSVPs. It is run by [YOUR NAME OR
-TEAM NAME] ("we"). This policy explains what Rally stores, why, and how to get it deleted.
+Rally ("the bot") is a Discord app for scheduling events and collecting RSVPs. It is run by the Rally Team ("we"). This policy explains what Rally stores, why, and how to get it deleted.
 
 ## What Rally stores
 
@@ -55,7 +51,7 @@ anyone who can see that channel.
 
 - **Discord** delivers all commands and button presses to Rally and displays its messages. Discord's own
   [Privacy Policy](https://discord.com/privacy) applies to your use of Discord.
-- **Hosting:** Rally runs on [HOSTING PROVIDER], which stores Rally's database and logs on its servers.
+- **Hosting:** Rally runs on Oracle Cloud, which stores Rally's database and logs on its servers.
 - **Google Calendar:** the "Add to calendar" button is a plain link. If you click it, your browser opens
   Google Calendar with the event's title and time filled in, and Google's privacy policy applies. Rally
   itself does not contact Google or send it any data.
@@ -64,7 +60,7 @@ anyone who can see that channel.
 
 Rally writes technical logs to help fix bugs. They contain event numbers and error messages. When a request
 to Discord fails, the log can include the content of that request, such as an event's title or the user IDs
-being pinged. Logs are kept by [HOSTING PROVIDER] for [LOG RETENTION PERIOD] and are only used for
+being pinged. Logs are kept by Oracle Cloud for up to 30 days and are only used for
 debugging.
 
 ## How long data is kept
@@ -72,16 +68,16 @@ debugging.
 - Events, RSVPs and server settings are kept while Rally is in the server.
 - When Rally is removed from a server, everything stored for that server is deleted. If Rally is removed
   while it is offline, the data is deleted the next time it starts.
-- [OPTIONAL, ONLY IF YOU ADD IT: Past events and their RSVPs are deleted automatically N days after they start.]
-- Database backups are kept for [BACKUP RETENTION PERIOD], then deleted.
+- Database backups are kept for 14 days, then deleted.
 
 ## Your choices and deletion requests
 
 - You can change your RSVP at any time with the buttons on the event post.
 - A host or moderator can cancel an event with `/event cancel`.
 - A server admin can delete all of that server's Rally data by removing Rally from the server.
-- To ask us to delete the data stored about you (for example your RSVPs) or to ask what we hold, contact us
-  at [SUPPORT SERVER LINK OR EMAIL]. Include your Discord user ID. We will respond within [30] days.
+- To ask us to delete the data stored about you (for example your RSVPs) or to ask what we hold, ask in the #help
+  channel of the [Rally Support server](https://discord.gg/57mvCd2AMS) and we'll follow up privately. Don't post
+  personal details publicly. We will respond within 30 days.
 
 ## Children
 
@@ -90,8 +86,8 @@ knowingly collect any information beyond what is described above.
 
 ## Changes
 
-If we change this policy, we will update the date above and post a notice in [SUPPORT SERVER].
+If we change this policy, we will update the date above and post a notice in the Rally Support server.
 
 ## Contact
 
-[SUPPORT SERVER LINK] · [CONTACT EMAIL]
+[Rally Support server](https://discord.gg/57mvCd2AMS)
