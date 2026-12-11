@@ -26,5 +26,15 @@
   },
   "engines": {
     "node": ">=20.6"
+  },
+  "description": "Events, RSVPs and reminders for Discord servers",
+  "author": "hearth studio",
+  "homepage": "https://github.com/hearth-studio/rally#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hearth-studio/rally.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hearth-studio/rally/issues"
   }
 }
