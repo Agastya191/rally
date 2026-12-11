@@ -1,4 +1,8 @@
-# Rally
+<p align="center"><img src="assets/icon.png" width="96" alt="rally icon"></p>
+
+<h1 align="center">rally</h1>
+
+<p align="center">by <a href="https://github.com/hearth-studio">hearth studio</a></p>
 
 Events, RSVPs and reminders for any Discord server. Post an event with `/event create`. Members tap
 **Going / Maybe / Can't make it**, everyone sees the time in their own time zone, and everyone going is
