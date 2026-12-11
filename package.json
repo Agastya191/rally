@@ -28,13 +28,13 @@
     "node": ">=20.6"
   },
   "description": "Events, RSVPs and reminders for Discord servers",
-  "author": "hearth studio",
-  "homepage": "https://github.com/hearth-studio/rally#readme",
+  "author": "39 Hz Studio",
+  "homepage": "https://github.com/39hz-studio/rally#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hearth-studio/rally.git"
+    "url": "git+https://github.com/39hz-studio/rally.git"
   },
   "bugs": {
-    "url": "https://github.com/hearth-studio/rally/issues"
+    "url": "https://github.com/39hz-studio/rally/issues"
   }
 }
