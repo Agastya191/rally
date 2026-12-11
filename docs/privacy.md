@@ -2,7 +2,7 @@
 
 _Last updated: December 9, 2026_
 
-Rally ("the bot") is a Discord app for scheduling events and collecting RSVPs. It is run by the Rally Team ("we"). This policy explains what Rally stores, why, and how to get it deleted.
+Rally ("the bot") is a Discord app for scheduling events and collecting RSVPs. It is run by hearth studio ("we"). This policy explains what Rally stores, why, and how to get it deleted.
 
 ## What Rally stores
 

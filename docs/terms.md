@@ -2,7 +2,7 @@
 
 _Last updated: December 9, 2026_
 
-These terms cover your use of Rally ("the bot"), a Discord app run by the Rally Team ("we"). By
+These terms cover your use of Rally ("the bot"), a Discord app run by hearth studio ("we"). By
 adding Rally to a server or using its commands, you agree to these terms. If you don't agree, don't use Rally.
 
 ## Using Rally
@@ -23,7 +23,7 @@ terms.
 
 ## Privacy
 
-How Rally handles data is described in the [Privacy Policy](https://rallyteam-hq.github.io/rally-legal/privacy).
+How Rally handles data is described in the [Privacy Policy](https://hearth-studio.github.io/rally-legal/privacy).
 
 ## Availability
 
