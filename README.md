@@ -2,7 +2,7 @@
 
 <h1 align="center">rally</h1>
 
-<p align="center">by <a href="https://github.com/39hz-studio">39 Hz Studio</a></p>
+<p align="center">by <a href="https://github.com/hearth-studio">Hearth</a></p>
 
 Events, RSVPs and reminders for any Discord server. Post an event with `/event create`. Members tap
 **Going / Maybe / Can't make it**, everyone sees the time in their own time zone, and everyone going is
